@@ -52,8 +52,8 @@
 - Required Skills
 	- [Marksmanship](skills-primary.md#marksmanship)
 - Suggested Skills
-	- If bows/crossbows: [Bowcraft](skills-secondary.md.md#bowcrafting) + [Lumberjacking](skills-secondary.md.md#lumberjacking)
-	- If throwing gloves: [Mining](skills-secondary.md.md#mining) + [Tinkering](skills-secondary.md.md#Tinkering)
+	- If bows/crossbows: [Bowcraft](skills-secondary.md#bowcrafting) + [Lumberjacking](skills-secondary.md#lumberjacking)
+	- If throwing gloves: [Mining](skills-secondary.md#mining) + [Tinkering](skills-secondary.md#tinkering)
 	- [Anatomy](skills-primary.md#anatomy)
 	- [Bushido](skills-primary.md#bushido)
 	- [Focus](skills-primary.md#focus)
